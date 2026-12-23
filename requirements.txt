@@ -1,2 +1,4 @@
-flask
-requests
+Flask
+curl_cffi
+playwright
+gunicorn
